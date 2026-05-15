@@ -1,0 +1,59 @@
+@import './base.css';
+
+/* Mobile-first responsive layout */
+#app {
+  width: 100%;
+  min-height: 100vh;
+  font-weight: normal;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links styling */
+a,
+.green {
+  text-decoration: none;
+  color: var(--primary-blue);
+  transition: 0.3s ease;
+}
+
+a:active {
+  opacity: 0.7;
+}
+
+@media (hover: hover) {
+  a:hover {
+    color: var(--light-blue);
+    text-decoration: underline;
+  }
+}
+
+/* Responsive container utilities */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 3rem);
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Mobile-first media queries */
+@media (min-width: 640px) {
+  /* Tablets */
+}
+
+@media (min-width: 1024px) {
+  /* Desktops */
+}
+
+@media (min-width: 1440px) {
+  /* Large screens */
+}
